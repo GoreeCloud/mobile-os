@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "id": "cuttlefish",
+      "architecture": "x86_64",
+      "tier": "development",
+      "qualified": false,
+      "flash_allowed": false,
+      "relock_allowed": false
+    },
+    {
+      "id": "dre",
+      "architecture": "arm64",
+      "tier": "experimental",
+      "qualified": false,
+      "flash_allowed": false,
+      "relock_allowed": false
+    },
+    {
+      "id": "pixel-reference",
+      "architecture": "arm64",
+      "tier": "unselected",
+      "qualified": false,
+      "flash_allowed": false,
+      "relock_allowed": false
+    }
+  ]
+}

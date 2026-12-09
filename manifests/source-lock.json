@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "baseline": {
+    "url": "https://android.googlesource.com/platform/manifest",
+    "tag": "android-17.0.0_r1",
+    "tag_object": "7a9e46ba6ed424f922a3457f4964e67e0b966201",
+    "commit": "5bc9a7ce1cd78dd53613bbfd0ebf506e1e4adb0f",
+    "status": "candidate"
+  },
+  "references": [
+    {
+      "name": "LineageOS dre",
+      "url": "https://github.com/LineageOS/android_device_oneplus_dre",
+      "commit": "406559edd2c53994725052a9b87a49e8f2ac36ac",
+      "license": "unresolved",
+      "status": "reference-only"
+    },
+    {
+      "name": "hardened_malloc",
+      "url": "https://github.com/GrapheneOS/hardened_malloc",
+      "commit": "d84693b1e0cf48f1308d672da9824205a967d97b",
+      "license": "MIT (repository metadata; full audit pending)",
+      "status": "reference-only"
+    }
+  ]
+}
