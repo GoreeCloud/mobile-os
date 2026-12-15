@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: planning; implementation unverified | Internal document revision: rev.1 | Last edited: 2026-12-09T12:53:18+00:00
+Status: planning; implementation unverified | Internal document revision: rev.2 | Last edited: 2026-12-15T09:06:05+00:00
 Repository: GoreeCloud/mobile-os/docs/ROADMAP.md | External document version: Not assigned
 
 I will progress through evidence-based milestones; version labels are planned, not released.
@@ -19,3 +19,6 @@ I will progress through evidence-based milestones; version labels are planned, n
 | v1.0 Stable | All applicable acceptance gates passed |
 
 Anchor qualification is separate. Exact Android release and physical hardware support remain unverified. No release dates committed.
+
+## Profiles delivery
+I incorporate [GoreeCloud Profiles](PROFILES.md) into v0.1 policy foundation, v0.2 virtual boot, v0.3 hardware/resource tests, v0.4 native UI, v0.5 isolation and consent, v0.6 ecosystem interfaces, v0.7 recovery, v0.8 automation and v0.9 qualification. No runtime milestone completed by the host contract.

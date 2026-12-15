@@ -1,6 +1,6 @@
 # Features
 
-Status: planning; implementation unverified | Internal document revision: rev.1 | Last edited: 2026-12-09T12:53:18+00:00
+Status: planning; implementation unverified | Internal document revision: rev.2 | Last edited: 2026-12-15T09:06:05+00:00
 Repository: GoreeCloud/mobile-os/docs/FEATURES.md | External document version: Not assigned
 
 ## Implemented
@@ -18,3 +18,6 @@ No OS runtime feature or bootable build is verified. Repository initialization a
 - Six applicable MIPS platforms: UI, Mesh, Identity, Open Sync, Wardveil and GoreeShield.
 
 No universal device or app compatibility, privacy/security parity, or performance claim until measured.
+
+## GoreeCloud Profiles
+I require multiple related profiles under one parent user, with configurable templates, isolated data, modes, sharing controls and native integration. See [Profiles](PROFILES.md). Local contract and overlay preview are development tools only.

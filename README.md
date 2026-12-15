@@ -1,6 +1,6 @@
 # GoreeCloud Mobile OS
 
-Status: planning; implementation unverified | Internal document revision: rev.1 | Last edited: 2026-12-09T12:53:18+00:00
+Status: planning; implementation unverified | Internal document revision: rev.2 | Last edited: 2026-12-15T09:06:05+00:00
 Repository: GoreeCloud/mobile-os/README.md | External document version: Not assigned
 
 **My device. My data. My freedom.**
@@ -14,3 +14,5 @@ Status: planning only. No bootable image, supported device or release is availab
 - [Objectives](docs/OBJECTIVES.md)
 
 Original code: Apache-2.0. Upstream component licenses and Linux GPL obligations remain applicable.
+
+- [GoreeCloud Profiles](docs/PROFILES.md) — founder-approved feature scope and development contract.

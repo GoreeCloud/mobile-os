@@ -1,6 +1,6 @@
 # Foundation engineering
 
-Internal document revision: rev.1 | Last edited: 2026-12-09T13:04:28+00:00
+Internal document revision: rev.2 | Last edited: 2026-12-15T09:06:05+00:00
 
 I maintain a deliberately limited, read-only host-side tool while the actual Android OS remains unbuilt.
 
@@ -26,3 +26,6 @@ Cuttlefish x86_64 first for development; eventual ARM64 physical device support 
 ## Threat boundaries
 
 The tool reads local resource metrics and checked-in JSON only. No credential retrieval, network listener, subprocess execution of upstream code, or privileged access. Review CI and upstream inputs; do not treat structural validation as cryptographic verification. Device policy is a development contract, not a device-level enforcement mechanism.
+
+## Profile contract
+See [Profiles](PROFILES.md) for the catalog, offline plan validator and candidate AOSP overlay preview. The host model does not create or enforce Android profiles.

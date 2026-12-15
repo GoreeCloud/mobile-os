@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "status": "development-only",
+  "max_profiles": 10,
+  "security_types": {
+    "primary": "existing-parent",
+    "managed": "android.os.usertype.profile.MANAGED",
+    "private": "android.os.usertype.profile.PRIVATE",
+    "isolated": "com.goreecloud.profile.ISOLATED"
+  },
+  "templates": [
+    {
+      "id": "personal",
+      "label": "Personal",
+      "security": "primary",
+      "glyph": "user",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "work",
+      "label": "Work",
+      "security": "managed",
+      "glyph": "briefcase",
+      "color": "#64748b"
+    },
+    {
+      "id": "business",
+      "label": "Business",
+      "security": "isolated",
+      "glyph": "building-2",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "security": "isolated",
+      "glyph": "users",
+      "color": "#16a34a"
+    },
+    {
+      "id": "private",
+      "label": "Private",
+      "security": "private",
+      "glyph": "lock-keyhole",
+      "color": "#d97706"
+    },
+    {
+      "id": "development",
+      "label": "Development",
+      "security": "isolated",
+      "glyph": "code",
+      "color": "#0891b2"
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "security": "isolated",
+      "glyph": "wallet",
+      "color": "#0d9488"
+    },
+    {
+      "id": "testing",
+      "label": "Testing",
+      "security": "isolated",
+      "glyph": "flask-conical",
+      "color": "#db2777"
+    },
+    {
+      "id": "entertainment",
+      "label": "Entertainment",
+      "security": "isolated",
+      "glyph": "gamepad-2",
+      "color": "#6366f1"
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "security": "isolated",
+      "glyph": "plane",
+      "color": "#0284c7"
+    },
+    {
+      "id": "custom",
+      "label": "Custom",
+      "security": "isolated",
+      "glyph": "plus-circle",
+      "color": "#64748b"
+    }
+  ],
+  "sharing": [
+    "clipboard",
+    "contacts",
+    "calendar",
+    "files",
+    "notifications",
+    "shortcuts",
+    "media",
+    "location",
+    "ai_context"
+  ],
+  "default_sharing": "deny"
+}
