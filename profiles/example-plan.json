@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "selected": "personal",
+  "profiles": [
+    {
+      "id": "personal",
+      "template": "personal",
+      "label": "Personal",
+      "mode": "active"
+    },
+    {
+      "id": "work",
+      "template": "work",
+      "label": "Work",
+      "mode": "paused"
+    },
+    {
+      "id": "business-a",
+      "template": "business",
+      "label": "Business A",
+      "mode": "background"
+    },
+    {
+      "id": "business-b",
+      "template": "business",
+      "label": "Business B",
+      "mode": "paused"
+    },
+    {
+      "id": "family",
+      "template": "family",
+      "label": "Family",
+      "mode": "background"
+    },
+    {
+      "id": "private",
+      "template": "private",
+      "label": "Private",
+      "mode": "locked"
+    }
+  ]
+}
